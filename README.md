@@ -26,3 +26,10 @@ This project explores embedded systems, serial communication, automation, motor 
 - Develop a web-based control interface.
 - Integrate hardware and software components.
 - Apply embedded systems and automation concepts to a practical engineering project.
+
+## References & Inspiration
+
+The following resource served as a reference for the 
+development of this project:
+
+- [DIY Machines — Arduino CNC Drawing Machine](https://www.diymachines.co.uk/arduino-cnc-drawing-machine) — Reference for the mechanical design and operating principles of the CNC plotter.
